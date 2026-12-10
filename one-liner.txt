@@ -1,0 +1,1 @@
+She found the API key in the public repo's very first commit, three years old — and the access logs showed someone had found it first.
